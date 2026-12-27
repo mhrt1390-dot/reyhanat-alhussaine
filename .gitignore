@@ -1,0 +1,4 @@
+.env
+rh_private/
+config.php
+*.sqlite
