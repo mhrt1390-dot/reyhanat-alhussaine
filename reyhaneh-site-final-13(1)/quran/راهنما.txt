@@ -1,0 +1,1 @@
+فایل quran.json ساخته‌شده با quran-builder را اینجا بگذارید.
